@@ -1,3 +1,5 @@
+**Русский** | [English](README.en.md)
+
 # OpenSXM
 
 Open V100 SXM2 boards: five GPUs on a card, NVLink pass-through to the next card.

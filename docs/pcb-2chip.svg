@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1080" viewBox="0 0 1240 1080">
+<rect width="1240" height="1080" fill="#f8f5f0"/>
+<text x="40" y="42" fill="#1e1e2e" font-size="28" font-weight="bold" font-family="Segoe UI,Arial">Печатная плата на два чипа</text>
+<text x="40" y="72" fill="#4c4f69" font-size="16" font-family="Segoe UI,Arial">Вид сверху. Контур 324 × 104 мм. Модули 140 × 78 мм, промежуток между ними 20 мм.</text>
+
+<!-- board -->
+<rect x="160" y="124" width="907" height="291" rx="6" fill="#f3efe6" stroke="#1e1e2e" stroke-width="2"/>
+<rect x="160" y="124" width="907" height="34" fill="#fff8e7"/>
+<rect x="160" y="376" width="907" height="39" fill="#eef3fb"/>
+
+<!-- modules -->
+<rect x="194" y="158" width="392" height="218" rx="6" fill="#ffffff" stroke="#1e66f5" stroke-width="2"/>
+<rect x="642" y="158" width="392" height="218" rx="6" fill="#ffffff" stroke="#1e66f5" stroke-width="2"/>
+
+<!-- center channel -->
+<rect x="588" y="162" width="52" height="210" rx="4" fill="#e7f6e4" stroke="#40a02b" stroke-width="1.5"/>
+<text x="614" y="248" fill="#40a02b" font-size="16" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">4</text>
+<text x="614" y="266" fill="#40a02b" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">линка</text>
+<text x="614" y="286" fill="#40a02b" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">100</text>
+<text x="614" y="300" fill="#40a02b" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">ГБ/с</text>
+
+<!-- module names, outer half, clear of the connectors -->
+<text x="330" y="250" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Левый чип</text>
+<text x="330" y="272" fill="#4c4f69" font-size="14" font-family="Segoe UI,Arial" text-anchor="middle">V100</text>
+<text x="330" y="292" fill="#4c4f69" font-size="13" font-family="Segoe UI,Arial" text-anchor="middle">140 × 78 мм</text>
+<text x="900" y="250" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Правый чип</text>
+<text x="900" y="272" fill="#4c4f69" font-size="14" font-family="Segoe UI,Arial" text-anchor="middle">V100</text>
+<text x="900" y="292" fill="#4c4f69" font-size="13" font-family="Segoe UI,Arial" text-anchor="middle">140 × 78 мм</text>
+
+<!-- left B, row 1 at top -->
+<rect x="532" y="187" width="48" height="159" rx="2" fill="#dce3f4" stroke="#1e66f5" stroke-width="1.5"/>
+<rect x="538" y="195" width="36" height="142" fill="#ffffff" stroke="#1e66f5" stroke-width="1"/>
+<text x="556" y="210" fill="#1e66f5" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">1</text>
+<text x="556" y="274" fill="#1e1e2e" font-size="14" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">B</text>
+<!-- left A -->
+<rect x="467" y="187" width="48" height="159" rx="2" fill="#f8e7b0" stroke="#df8e1d" stroke-width="1.5"/>
+<rect x="473" y="195" width="36" height="142" fill="#fffdf6" stroke="#df8e1d" stroke-width="1"/>
+<text x="491" y="210" fill="#df8e1d" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">1</text>
+<text x="491" y="274" fill="#1e1e2e" font-size="14" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">A</text>
+
+<!-- right B, row 1 at bottom -->
+<rect x="648" y="187" width="48" height="159" rx="2" fill="#dce3f4" stroke="#1e66f5" stroke-width="1.5"/>
+<rect x="654" y="195" width="36" height="142" fill="#ffffff" stroke="#1e66f5" stroke-width="1"/>
+<text x="672" y="328" fill="#1e66f5" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">1</text>
+<text x="672" y="274" fill="#1e1e2e" font-size="14" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">B</text>
+<!-- right A -->
+<rect x="713" y="187" width="48" height="159" rx="2" fill="#f8e7b0" stroke="#df8e1d" stroke-width="1.5"/>
+<rect x="719" y="195" width="36" height="142" fill="#fffdf6" stroke="#df8e1d" stroke-width="1"/>
+<text x="737" y="328" fill="#df8e1d" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">1</text>
+<text x="737" y="274" fill="#1e1e2e" font-size="14" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">A</text>
+
+<!-- clock sits in the top strip, above the gap -->
+<text x="614" y="98" fill="#1e66f5" font-size="13" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">156,25 МГц, перемычка «ведущая»</text>
+
+<!-- 8-pin, shifted toward the center -->
+<rect x="468" y="112" width="50" height="22" rx="3" fill="#f6d56a" stroke="#df8e1d"/>
+<rect x="524" y="112" width="50" height="22" rx="3" fill="#f6d56a" stroke="#df8e1d"/>
+<rect x="654" y="112" width="50" height="22" rx="3" fill="#f6d56a" stroke="#df8e1d"/>
+<rect x="710" y="112" width="50" height="22" rx="3" fill="#f6d56a" stroke="#df8e1d"/>
+<text x="493" y="127" fill="#1e1e2e" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">12 В</text>
+<text x="549" y="127" fill="#1e1e2e" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">12 В</text>
+<text x="679" y="127" fill="#1e1e2e" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">12 В</text>
+<text x="735" y="127" fill="#1e1e2e" font-size="11" font-family="Segoe UI,Arial" text-anchor="middle">12 В</text>
+
+<!-- four PCIe x8 side by side at bottom center -->
+<rect x="462" y="404" width="73" height="26" rx="3" fill="#ffffff" stroke="#1e66f5"/>
+<rect x="539" y="404" width="73" height="26" rx="3" fill="#ffffff" stroke="#1e66f5"/>
+<rect x="616" y="404" width="73" height="26" rx="3" fill="#ffffff" stroke="#1e66f5"/>
+<rect x="693" y="404" width="73" height="26" rx="3" fill="#ffffff" stroke="#1e66f5"/>
+<text x="498" y="421" fill="#1e66f5" font-size="11" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">x8</text>
+<text x="575" y="421" fill="#1e66f5" font-size="11" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">x8</text>
+<text x="652" y="421" fill="#1e66f5" font-size="11" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">x8</text>
+<text x="729" y="421" fill="#1e66f5" font-size="11" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">x8</text>
+<text x="614" y="448" fill="#1e66f5" font-size="13" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">PCIe, 100 МГц с кабеля</text>
+
+<!-- left edge -->
+<rect x="132" y="128" width="28" height="26" rx="3" fill="#d7e6ff" stroke="#1e66f5"/>
+<text x="146" y="145" fill="#1e66f5" font-size="10" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">156</text>
+<rect x="128" y="202" width="32" height="73" rx="3" fill="#e6e9ef" stroke="#4c4f69"/>
+<text x="144" y="243" fill="#1e1e2e" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">8i</text>
+<rect x="128" y="286" width="32" height="73" rx="3" fill="#e6e9ef" stroke="#4c4f69"/>
+<text x="144" y="327" fill="#1e1e2e" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">8i</text>
+<text x="118" y="145" fill="#1e66f5" font-size="13" font-family="Segoe UI,Arial" text-anchor="end">вход</text>
+<text x="118" y="243" fill="#1e1e2e" font-size="13" font-family="Segoe UI,Arial" text-anchor="end">левый чип</text>
+<text x="118" y="327" fill="#1e1e2e" font-size="13" font-family="Segoe UI,Arial" text-anchor="end">правый чип</text>
+
+<!-- right edge -->
+<rect x="1067" y="128" width="28" height="26" rx="3" fill="#d7e6ff" stroke="#1e66f5"/>
+<text x="1081" y="145" fill="#1e66f5" font-size="10" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">156</text>
+<rect x="1067" y="202" width="32" height="73" rx="3" fill="#e6e9ef" stroke="#4c4f69"/>
+<text x="1083" y="243" fill="#1e1e2e" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">8i</text>
+<rect x="1067" y="286" width="32" height="73" rx="3" fill="#e6e9ef" stroke="#4c4f69"/>
+<text x="1083" y="327" fill="#1e1e2e" font-size="12" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">8i</text>
+<text x="1108" y="145" fill="#1e66f5" font-size="13" font-family="Segoe UI,Arial" text-anchor="start">выход</text>
+<text x="1108" y="243" fill="#1e1e2e" font-size="13" font-family="Segoe UI,Arial" text-anchor="start">левый чип</text>
+<text x="1108" y="327" fill="#1e1e2e" font-size="13" font-family="Segoe UI,Arial" text-anchor="start">правый чип</text>
+
+<!-- scale -->
+<line x1="160" y1="478" x2="272" y2="478" stroke="#1e1e2e" stroke-width="1.5"/>
+<line x1="160" y1="472" x2="160" y2="484" stroke="#1e1e2e" stroke-width="1.5"/>
+<line x1="272" y1="472" x2="272" y2="484" stroke="#1e1e2e" stroke-width="1.5"/>
+<text x="216" y="498" fill="#4c4f69" font-size="12" font-family="Segoe UI,Arial" text-anchor="middle">40 мм</text>
+<text x="400" y="498" fill="#4c4f69" font-size="13" font-family="Segoe UI,Arial" text-anchor="start">плата 324 × 104 мм</text>
+
+<!-- side stack -->
+<text x="40" y="540" fill="#1e1e2e" font-size="20" font-weight="bold" font-family="Segoe UI,Arial">Сток под модулем</text>
+<rect x="40" y="556" width="760" height="22" fill="#c5cad3" stroke="#4c4f69"/>
+<text x="52" y="572" fill="#1e1e2e" font-size="14" font-family="Segoe UI,Arial">Алюминиевая пластина на каждый модуль, восемь стоек M3</text>
+<rect x="40" y="578" width="760" height="16" fill="#f7f3ea" stroke="#4c4f69"/>
+<text x="52" y="590" fill="#1e1e2e" font-size="13" font-family="Segoe UI,Arial">Плёнка 0,2 мм между металлом и платой, с отверстиями под винты</text>
+<rect x="40" y="594" width="760" height="22" fill="#d9ead3" stroke="#40a02b"/>
+<text x="52" y="610" fill="#1e1e2e" font-size="14" font-family="Segoe UI,Arial">Плата 1,6 мм, 10 слоёв. Пары NVLink 85 Ом между землями. 12 В своими слоями.</text>
+<rect x="40" y="616" width="760" height="22" fill="#dce3f4" stroke="#1e66f5"/>
+<text x="52" y="632" fill="#1e1e2e" font-size="14" font-family="Segoe UI,Arial">MEG-Array 400, поле 10 × 40, шаг 1,27 мм. Высота стыка читается с корпуса переходника.</text>
+<rect x="40" y="638" width="760" height="22" fill="#ffffff" stroke="#1e66f5"/>
+<text x="52" y="654" fill="#1e1e2e" font-size="14" font-family="Segoe UI,Arial">Модуль V100 сверху</text>
+
+<!-- notes -->
+<rect x="40" y="690" width="1160" height="340" rx="8" fill="#f2f2f2" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="60" y="722" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial">Как сложено</text>
+<text x="60" y="752" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Поля срезаны до корпусов: сбоку 12 мм под MCIO, сверху 12 мм под 8 pin, снизу 14 мм. Четыре кабеля PCI Express стоят рядом по центру.</text>
+<text x="60" y="778" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Промежуток 20 мм. Четыре линка идут поперёк него, вдоль разъёма высотой около 51 мм им хватает места.</text>
+<text x="60" y="804" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Разъём B смотрит в промежуток. Прозвоненная группа идёт по контактам замера. Остальные линки берутся из таблицы.</text>
+<text x="60" y="830" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Краевые линки выходят на MCIO 8i. Правый край зеркалит левый, прямой кабель сводит передачу с приёмом.</text>
+<text x="60" y="856" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">На левом модуле ряд 1 сверху, столбец A к промежутку. Правый модуль повёрнут на 180°, ряд 1 у него снизу.</text>
+<text x="60" y="882" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Питание: четыре разъёма 8 pin у середины верхнего края, около 600 Вт. Жёлтые ряды на 12 В, зелёные на землю. K39 свободный.</text>
+<text x="60" y="908" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Генератор включается, если слева пусто или замкнута перемычка. На чипы идут отдельные пары.</text>
+<text x="60" y="934" fill="#1e1e2e" font-size="15" font-family="Segoe UI,Arial">Дальше обмер: восемь отверстий и расстояние между разъёмами A и B. Потом посадочное место.</text>
+<text x="60" y="968" fill="#4c4f69" font-size="14" font-family="Segoe UI,Arial">Размер модуля 140 × 78 мм — из описания Tesla V100. Корпус MCIO 8i по длинной стороне около 26 мм, в глубину около 10 мм.</text>
+<text x="60" y="994" fill="#4c4f69" font-size="14" font-family="Segoe UI,Arial">Отверстия M3 снимутся штангенциркулем с модуля. Заказ после обучения прозвоненного линка.</text>
+</svg>

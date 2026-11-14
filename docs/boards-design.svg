@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1680" viewBox="0 0 1180 1680">
+<rect width="1180" height="1680" fill="#f8f5f0"/>
+<text x="40" y="48" fill="#1e1e2e" font-size="28" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="start">Плата на два чипа</text>
+<text x="40" y="78" fill="#4c4f69" font-size="16" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Четыре линка между чипами. На каждом краю два линка и отдельная пара 156,25 МГц.</text>
+<rect x="40" y="140" width="150" height="280" rx="10" fill="#e6e9ef" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="115" y="175" fill="#1e1e2e" font-size="16" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Левый край</text>
+<text x="115" y="210" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">MCIO 8i</text>
+<text x="115" y="232" fill="#4c4f69" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">от левого чипа</text>
+<text x="115" y="268" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">MCIO 8i</text>
+<text x="115" y="290" fill="#4c4f69" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">от правого чипа</text>
+<text x="115" y="340" fill="#1e66f5" font-size="15" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">156,25 МГц</text>
+<text x="115" y="362" fill="#1e66f5" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">вход</text>
+<rect x="990" y="140" width="150" height="280" rx="10" fill="#e6e9ef" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="1065" y="175" fill="#1e1e2e" font-size="16" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Правый край</text>
+<text x="1065" y="210" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">MCIO 8i</text>
+<text x="1065" y="232" fill="#4c4f69" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">от левого чипа</text>
+<text x="1065" y="268" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">MCIO 8i</text>
+<text x="1065" y="290" fill="#4c4f69" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">от правого чипа</text>
+<text x="1065" y="340" fill="#1e66f5" font-size="15" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">156,25 МГц</text>
+<text x="1065" y="362" fill="#1e66f5" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">выход</text>
+<rect x="330" y="170" width="200" height="150" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2.5"/>
+<text x="430" y="230" fill="#1e1e2e" font-size="20" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Левый чип</text>
+<text x="430" y="258" fill="#4c4f69" font-size="16" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">V100</text>
+<text x="430" y="286" fill="#4c4f69" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">PCI x16 вниз</text>
+<rect x="650" y="170" width="200" height="150" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2.5"/>
+<text x="750" y="230" fill="#1e1e2e" font-size="20" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Правый чип</text>
+<text x="750" y="258" fill="#4c4f69" font-size="16" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">V100</text>
+<text x="750" y="286" fill="#4c4f69" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">PCI x16 вниз</text>
+<line x1="190" y1="200" x2="330" y2="230" stroke="#89b4fa" stroke-width="3" stroke-linecap="round"/>
+<line x1="850" y1="230" x2="990" y2="200" stroke="#89b4fa" stroke-width="3" stroke-linecap="round"/>
+<line x1="190" y1="250" x2="330" y2="230" stroke="#89b4fa" stroke-width="3" stroke-linecap="round"/>
+<line x1="850" y1="230" x2="990" y2="250" stroke="#89b4fa" stroke-width="3" stroke-linecap="round"/>
+<line x1="530" y1="245" x2="650" y2="245" stroke="#40a02b" stroke-width="6" stroke-linecap="round"/>
+<text x="590" y="230" fill="#40a02b" font-size="16" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="590" y="268" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">100 ГБ/с</text>
+<text x="590" y="286" fill="#40a02b" font-size="12" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">в каждую сторону</text>
+<rect x="330" y="450" width="520" height="150" rx="10" fill="#fff8e7" stroke="#df8e1d" stroke-width="1.5"/>
+<text x="350" y="482" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Генератор включается, если слева пусто или стоит перемычка «ведущая».</text>
+<text x="350" y="510" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Иначе 156,25 МГц приходит слева и уходит направо. На чипы отдельные пары.</text>
+<text x="350" y="538" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">В кольце перемычка на одной плате. Обратный кабель без тактовой пары.</text>
+<text x="350" y="566" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">PCI Express без коммутатора: четыре кабеля по восемь линий.</text>
+<text x="40" y="660" fill="#4c4f69" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Питание по прозвону: жёлтые ряды на 12 В, зелёные на землю, K39 свободный.</text>
+<text x="40" y="686" fill="#4c4f69" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Снизу алюминиевая пластина, восемь отверстий M3 на чип, плёнка около 0,2 мм.</text>
+<text x="40" y="760" fill="#1e1e2e" font-size="28" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="start">Плата на пять чипов</text>
+<text x="40" y="790" fill="#4c4f69" font-size="16" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">У каждого чипа четыре линка на плате, один влево и один вправо.</text>
+<rect x="80" y="840" width="150" height="120" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2"/>
+<text x="155" y="890" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Чип 1</text>
+<text x="155" y="918" fill="#40a02b" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="155" y="938" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">на плате</text>
+<rect x="300" y="840" width="150" height="120" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2"/>
+<text x="375" y="890" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Чип 2</text>
+<text x="375" y="918" fill="#40a02b" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="375" y="938" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">на плате</text>
+<rect x="520" y="840" width="150" height="120" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2"/>
+<text x="595" y="890" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Чип 3</text>
+<text x="595" y="918" fill="#40a02b" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="595" y="938" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">на плате</text>
+<rect x="740" y="840" width="150" height="120" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2"/>
+<text x="815" y="890" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Чип 4</text>
+<text x="815" y="918" fill="#40a02b" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="815" y="938" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">на плате</text>
+<rect x="960" y="840" width="150" height="120" rx="10" fill="#fff" stroke="#1e66f5" stroke-width="2"/>
+<text x="1035" y="890" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Чип 5</text>
+<text x="1035" y="918" fill="#40a02b" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">4 линка</text>
+<text x="1035" y="938" fill="#40a02b" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">на плате</text>
+<line x1="230" y1="900" x2="300" y2="900" stroke="#40a02b" stroke-width="4" stroke-linecap="round"/>
+<line x1="450" y1="900" x2="520" y2="900" stroke="#40a02b" stroke-width="4" stroke-linecap="round"/>
+<line x1="670" y1="900" x2="740" y2="900" stroke="#40a02b" stroke-width="4" stroke-linecap="round"/>
+<line x1="890" y1="900" x2="960" y2="900" stroke="#40a02b" stroke-width="4" stroke-linecap="round"/>
+<rect x="40" y="1000" width="160" height="90" rx="10" fill="#e6e9ef" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="120" y="1036" fill="#1e1e2e" font-size="15" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Левый край</text>
+<text x="120" y="1060" fill="#1e1e2e" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">5 × MCIO 8i</text>
+<text x="120" y="1080" fill="#1e66f5" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">156,25 вход</text>
+<rect x="980" y="1000" width="160" height="90" rx="10" fill="#e6e9ef" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="1060" y="1036" fill="#1e1e2e" font-size="15" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="middle">Правый край</text>
+<text x="1060" y="1060" fill="#1e1e2e" font-size="14" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">5 × MCIO 8i</text>
+<text x="1060" y="1080" fill="#1e66f5" font-size="13" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="middle">156,25 выход</text>
+<rect x="250" y="1140" width="680" height="130" rx="10" fill="#fff8e7" stroke="#df8e1d" stroke-width="1.5"/>
+<text x="270" y="1176" fill="#1e1e2e" font-size="16" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="start">Коммутатор PCI Express на 96 линий.</text>
+<text x="270" y="1206" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Пять выходов x16 на чипы. Один кабель x16 в компьютер.</text>
+<text x="270" y="1234" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Пять чипов делят около 16 ГБ/с до компьютера.</text>
+<rect x="40" y="1320" width="1100" height="280" rx="10" fill="#f2f2f2" stroke="#4c4f69" stroke-width="1.5"/>
+<text x="60" y="1356" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="start">Что уже измерено</text>
+<text x="60" y="1392" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Один линк, 32 провода, между средними разъёмами переходника. Эта группа входит в четвёрку на плате двух чипов.</text>
+<text x="60" y="1422" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">12 В и земля на разъёме питания. K39 на обоих силовых разъёмах молчит и остаётся свободным.</text>
+<text x="60" y="1452" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Тактовый сигнал: E20 и F20, по 50 Ом на землю, между модулями провода нет.</text>
+<text x="60" y="1496" fill="#1e1e2e" font-size="18" font-weight="bold" font-family="Segoe UI,Arial" text-anchor="start">Дальше</text>
+<text x="60" y="1532" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Схема платы на два чипа. Прозвоненная группа разводится по измеренным контактам.</text>
+<text x="60" y="1562" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Остальные три внутренних линка и четыре краевых берутся из таблицы.</text>
+<text x="60" y="1592" fill="#1e1e2e" font-size="15" font-weight="normal" font-family="Segoe UI,Arial" text-anchor="start">Плата заказывается после того, как на двух чипах обучается прозвоненный линк.</text>
+</svg>
